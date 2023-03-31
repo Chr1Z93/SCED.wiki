@@ -13,12 +13,12 @@ To understand how we decompose a mod it’s necessary to have a high-level under
 * **Code**: Each object can have a script associated with it, as can the mod itself.  These scripts are in Lua and self-contained by the object.  This includes multiple copies of the same object, their scripts are unrelated.
 
 Picking a few elements out of the mod, it looks like this:
-![drawing](https://docs.google.com/drawings/d/12345/export/png)
+![drawing](https://imgur.com/Mm3HQ4m)
 
 This is not an easy system to work with.  Code is duplicated, and any changes must be applied to multiple copies of the object.  As an example, both the Playmat and ArkhamLoader objects need position information for the playmats (called Zones).  If someone makes a change to the positions on a Playmat object, they must send the details of that change to a single mod maintainer, who applies it five times, and needs to know that the Loader uses the same information.
 
 A better system might look like this:
-![drawing](https://docs.google.com/drawings/d/12345/export/png)
+![drawing](https://imgur.com/T1cczcy)
 
 Code can be referenced from multiple objects, and common code can be shared between them.  If a Zone moves, it must only be changed once rather than five times.
 
