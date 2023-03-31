@@ -1,4 +1,3 @@
-# A Primer on TTS Mod Decomposition
 This aims to explain the basic concepts of mod decomposition - how and why to do it.
 
 # Why Decomposition?
