@@ -13,12 +13,12 @@ To understand how we decompose a mod it’s necessary to have a high-level under
 * **Code**: Each object can have a script associated with it, as can the mod itself.  These scripts are in Lua and self-contained by the object.  This includes multiple copies of the same object, their scripts are unrelated.
 
 Picking a few elements out of the mod, it looks like this:
-![drawing](https://imgur.com/Mm3HQ4m)
+![drawing](https://i.imgur.com/Mm3HQ4m.png)
 
 This is not an easy system to work with.  Code is duplicated, and any changes must be applied to multiple copies of the object.  As an example, both the Playmat and ArkhamLoader objects need position information for the playmats (called Zones).  If someone makes a change to the positions on a Playmat object, they must send the details of that change to a single mod maintainer, who applies it five times, and needs to know that the Loader uses the same information.
 
 A better system might look like this:
-![drawing](https://imgur.com/T1cczcy)
+![drawing](https://i.imgur.com/T1cczcy.png)
 
 Code can be referenced from multiple objects, and common code can be shared between them.  If a Zone moves, it must only be changed once rather than five times.
 
@@ -61,7 +61,8 @@ Second is simply the work involved, especially where the decomposition/integrati
 # Is It Worth It?
 Yes.  Next question!
 
-# No, Really… Is It Worth It?
+No, Really… Is It Worth It?
+
 Yes, really.  SCED continues to grow, and the load on the mod maintainer has continued to increase.  The difficulty of integration places severe limitations on the complexity of changes, or makes them very challenging.  As an example, a recent change in 2.3.0 required 32 new custom objects and changes to another existing one just for an incomplete implementation of the feature.  These were passed around to multiple people, with that process repeated each time a bug or issue was found.  Another changed almost 1,000 lines of code across 3 different files.
 
 The benefits of this - source control with small easy reviews, history, simple releases that enable a beta channel and frequent updates, make the effort worth it.
