@@ -85,7 +85,7 @@ Whether this card is a Weakness. Value should be true or false (note that this i
 If this card is a Basic Weakness, how many copies are in the standard weakness pool.  e.g. Amnesia is 2, each of the variants of Unspeakable Oath are 1, etc.
 
 #### hidden: Boolean
-If this card is a Hidden treachery.  Only present if the value is true.
+If this card is a **Hidden** treachery.  Only present if the value is true.
 
 #### bonded: List of Structures
 This field contains a list of cards which are bonded to this card, and the count which will be included when a deck is loaded.  These are currently only used by the ArkhamDB Importer and due to complexity they are omitted here.  If you are interested in exploring this data structure, reviewing Ms. Doyle along with Hope, Zeal, and Augur is a good place to do so.
@@ -103,12 +103,7 @@ This field contains instructions for tokens which should be spawned when a card 
 * `countPerInvestigator`: How many tokens should be spawned per investigator in the game
 * `replenish`: How many of the tokens should be replenished during the owner's upkeep, always up to the maximum uses.
 
-#### willpowerIcons
-intellectIcons
-combatIcons
-agilityIcons
-wildIcons: Number
-
+#### willpowerIcons, intellectIcons, combatIcons, agilityIcons, wildIcons: Number
 For most cards these fields hold the number of skill icons on the card.  For an investigator card, they hold the base stats.  If the card has no icons of a particular type, these fields are omitted.
 
 #### dynamicIcons: Boolean
@@ -203,7 +198,7 @@ This section lists the uses for each field, either already in SCED or planned fo
 * `locationFront`/locationBack: Automatic location connections, victory area calculator, clue spawning
 
 ## Examples
-#### Roland Banks
+### Roland Banks
 
 ```
 {
@@ -223,7 +218,7 @@ This section lists the uses for each field, either already in SCED or planned fo
 }
 ```
 
-#### Roland Banks Minicard
+### Roland Banks Minicard
 ```
 {
   "id": "01001-m",
@@ -235,7 +230,7 @@ This section lists the uses for each field, either already in SCED or planned fo
 }
 ```
 
-#### Paranoia
+### Paranoia
 ```
 {
   "id": "01097",
@@ -251,7 +246,7 @@ This section lists the uses for each field, either already in SCED or planned fo
 }
 ```
 
-#### Shrivelling, Level 3
+### Shrivelling, Level 3
 ```
 {
   "id": "02154",
@@ -273,7 +268,7 @@ This section lists the uses for each field, either already in SCED or planned fo
 }
 ```
 
-#### .45 Thompson, Level 0
+### .45 Thompson, Level 0
 ```
 {
   "id": "05115",
@@ -294,7 +289,7 @@ This section lists the uses for each field, either already in SCED or planned fo
 }
 ```
 
-#### Arcane Initiate, Level 3
+### Arcane Initiate, Level 3
 ```
 {
   "id": "03271",
@@ -321,7 +316,7 @@ This section lists the uses for each field, either already in SCED or planned fo
 }
 ```
 
-#### Northside (Night of the Zealot)
+### Northside (Night of the Zealot)
 ```
 {
   "id": "01134",
@@ -347,7 +342,7 @@ This section lists the uses for each field, either already in SCED or planned fo
 }
 ```
 
-#### Arkham Woods, Tangled Thicket (Night of the Zealot)
+### Arkham Woods, Tangled Thicket (Night of the Zealot)
 ```
 {
   "id": "01154",
