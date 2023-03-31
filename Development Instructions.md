@@ -74,7 +74,7 @@ The GitHub integration was introduced in SCED 2.3.  Ensure you are using an upda
 This is a high level overview of the basic workflow for adding code to the mod and repository.  There are a number of guides out there for working with Atom, TTS, and GitHub which can provide addition details, or feel free to ask for help in the #contribution-creators-discuss channel on Discord.
 
 1. Load the mod and retrieve the scripts in Atom (described above)
-2. Create a new branch to work in.  At the bottom right of Atom click on the Branch indicator (it likely says main), and create a new branch \
+2. Create a new branch to work in.  At the bottom right of Atom click on the Branch indicator (it likely says main), and create a new branch.
 
 ![](https://i.imgur.com/d8PTgl2.png)
 
