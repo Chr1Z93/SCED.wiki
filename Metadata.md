@@ -1,27 +1,26 @@
-# Metadata
-## What is Metadata?
+# What is Metadata?
 Metadata is descriptive data about an object.  For SCED we place metadata in cards to let the mod know more about the card than simply “This is a card with a picture.”
 
-### How Do We Use It?
+## How Do We Use It?
 Card metadata is stored in the GM Notes field for each individual card.  In TTS, this field is only visible to (and can be edited by) the Black player.  This data is then used to enable scripting features within the mod such as the ArkhamDB loader and deck builder containers, token spawning, and more.
 
-## Tags
+# Tags
 TTS tags are placed on each card, primarily to support more targeted snap points.  The tags used are **PlayerCard**, **ScenarioCard**, **Asset**, **Investigator**, and **Location**.  Every card should have one of PlayerCard or ScenarioCard, while Asset, Investigator, and Location are added to the cards of the appropriate type.  So for example, Miskatonic Quad would have the ScenarioCard and Location tags, while Drawn to the Flame would have only the PlayerCard tag.
 
 These are stored in the tags field of the TTS object JSON definition, as an array.
 
-## Metadata Structure
+# Metadata Structure
 Metadata is stored as a JSON string in the GM Notes field, and must follow a strict style and structure to work properly.  If something in a card’s metadata is incorrect it could cause features to fail or errors within the mod.
 
 A brief word on JSON: JSON is a simple, human readable text format.  There are a number of JSON primers available on the internet, and it’s good to understand it before trying to write/modify the metadata.  The structure is fairly straightforward though, so you can probably get by with using an existent card as a template.  Be sure to test it though!
 
-### Top-level Structure
+## Top-level Structure
 Card metadata is a single JSON object, which starts with { and ends with }.
 
-### Fields
+## Fields
 Individual fields (each described below) are listed in a `"name" : value` set.  Commas must separate each field.  All fields are technically optional, but omitting fields may cause the card to be missed by certain functions.  For example, `class` is not required, but if it’s not present the Build/Upgrade Deck tokens will miss that card.  Fields are generally omitted if they are not relevant or the data is empty, such as `cost `on a treachery or `traits `on a card with no traits.  Boolean fields which are rarely true (such as `permanent `or `weakness`) are also skipped if the value is false.
 
-#### id: String
+### id: String
 The ID field holds the unique ID for cards in TTS.  No two cards should have the same ID.  For most cards this is the ArkhamDB `code` field.  For example, Roland Banks is “01001”.
 
 Some cards, mostly investigators, have a suffix attached to distinguish different versions.  These possible suffixes are:
@@ -33,10 +32,10 @@ Some cards, mostly investigators, have a suffix attached to distinguish differen
 * `-pf`: Parallel front and normal back version of the investigator
 * `-pb`: Parallel back and normal front version of the investigator
 
-#### alternate_ids: List of Strings
+### alternate_ids: List of Strings
 These are alternate IDs which the card should match to.  It is exclusively used to handle cases where ArkhamDB has multiple entries for the same card, such as Deduction (from the Core and Harvey Walters packs) or Marie Lambeau (promotional book release and Innsmouth).  You should not have to worry about this field.
 
-#### type: String
+### type: String
 The card type.  Possible values:
 * Investigator
 * Minicard
@@ -49,7 +48,7 @@ The card type.  Possible values:
 * Act
 * Agenda
 
-#### class: String
+### class: String
 The card’s class name.  If a card has no class (such as an investigator signature card) this should be omitted.  Minicards will also have no class.  Possible values:
 * Guardian
 * Seeker
@@ -60,37 +59,37 @@ The card’s class name.  If a card has no class (such as an investigator signat
 * Mythos
 * **_Multiclass special case_**: If a card has multiple classes, they should be listed as a single string separated by a | character.  Example: “Guardian|Rogue” or “Seeker|Survivor|Mystic”
 
-#### traits: String
+### traits: String
 A single string listing the card’s traits separated by period and space (“. “).  This should be identical to the trait line on the card, e.g. “Item. Weapon. Melee.”
 
-#### startsInPlay: Boolean
+### startsInPlay: Boolean
 This card starts the game in play.  Only present if true.
 
-#### startsInHand: Boolean
+### startsInHand: Boolean
 This card starts the game in its owner’s hand.  Only present if true.
 
-#### cost: Number
+### cost: Number
 Cost of the card.
 
-#### level: Number
+### level: Number
 The level of the card, 0-5.  If a card has no level (such as an encounter card or investigator signature card) this should be omitted.
 
-#### permanent: Boolean
+### permanent: Boolean
 Whether this card is a Permanent. Value should be true or false (note that this is not a string, so it should not have quotes) and will only be present if the value is true.
 
-#### weakness: Boolean
+### weakness: Boolean
 Whether this card is a Weakness. Value should be true or false (note that this is not a string, so it should not have quotes) and will only be present if the value is true.
 
-#### basicWeaknessCount: Number
+### basicWeaknessCount: Number
 If this card is a Basic Weakness, how many copies are in the standard weakness pool.  e.g. Amnesia is 2, each of the variants of Unspeakable Oath are 1, etc.
 
-#### hidden: Boolean
+### hidden: Boolean
 If this card is a **Hidden** treachery.  Only present if the value is true.
 
-#### bonded: List of Structures
+### bonded: List of Structures
 This field contains a list of cards which are bonded to this card, and the count which will be included when a deck is loaded.  These are currently only used by the ArkhamDB Importer and due to complexity they are omitted here.  If you are interested in exploring this data structure, reviewing Ms. Doyle along with Hope, Zeal, and Augur is a good place to do so.
 
-#### uses: List of Structure
+### uses: List of Structure
 This field contains instructions for tokens which should be spawned when a card is placed in the appropriate play area.  It is a **list of structures** with the following fields.  Note that `count `and `countPerInvestigator `can exist in the same entry.
 
 * `token`: The type of token which should be spawned.  Possible values:
@@ -103,32 +102,32 @@ This field contains instructions for tokens which should be spawned when a card 
 * `countPerInvestigator`: How many tokens should be spawned per investigator in the game
 * `replenish`: How many of the tokens should be replenished during the owner's upkeep, always up to the maximum uses.
 
-#### willpowerIcons, intellectIcons, combatIcons, agilityIcons, wildIcons: Number
+### willpowerIcons, intellectIcons, combatIcons, agilityIcons, wildIcons: Number
 For most cards these fields hold the number of skill icons on the card.  For an investigator card, they hold the base stats.  If the card has no icons of a particular type, these fields are omitted.
 
-#### dynamicIcons: Boolean
+### dynamicIcons: Boolean
 Indicates whether the card can gain skill icons under some circumstances.  Will only be present for Skill cards.  Omitted unless the value is true.
 
-#### negativeIcons: Boolean
+### negativeIcons: Boolean
 Indicates whether a card’s icons subtract from the skill value instead of adding to it.  Will only be present for Skill cards.  Omitted unless the value is true.
 
-#### victory: Number
+### victory: Number
 If a card _other than a Location_ has a Victory X value, including Victory 0, it is placed here.  This field will be omitted if the card has no Victory value.  See `locationBack `and `locationFront `for details on location victory values.
 
-#### doomThreshold
+### doomThreshold
 doomThresholdPerInvestigator
 clueThreshold
 clueThresholdPerInvestigator: Number
 
 For Acts and Agendas (only) holds the appropriate advancement thresholds.  These fields may be combined, for example an Agenda where the doom is increased by 1 per investigator, both fields would be set.
 
-#### customizations: Structure
+### customizations: Structure
 For customizable cards such as Runic Axe, holds detail on the available upgrades.  There is a great deal of other integration required to customizable cards, so detail here is skipped for simplicity.
 
-#### cycle: String
+### cycle: String
 The campaign cycle this card was released in.  This is used for official content, and for player cards only.  It is omitted for all other cases.
 
-#### locationFront
+### locationFront
 locationBack: Structure
 Location-specific information.  `locationFront `and `locationBack `share the same structure:
 * victory: Number
@@ -140,7 +139,7 @@ Location-specific information.  `locationFront `and `locationBack `share the sam
 * uses: Array of Structures
   * Generally used for clue spawning, but can include any token type.
 
-### Location Icons
+## Location Icons
 `icons `and `connections `define icon information for `locations`.  icons holds the location's identifying icons (upper left), and `connections `the locations which this one connects to (bottom of the card).  Each can have multiple values, including the printed icons and extra values from traits to support "connected to each X" card effects.  These are collectively all "icons" even if it's not a printed icon.
 
 The specific names used for each icon are not relevant, but they must match for SCED code to make sense of them.  If you are working on a custom scenario and want to use "sq" instead of Square that's fine, so long as every other location also uses "sq".  Official content will always use the icons from the list below:
@@ -173,7 +172,7 @@ The specific names used for each icon are not relevant, but they must match for 
   * RitualSite
 
 
-## Applications
+# Applications
 This section lists the uses for each field, either already in SCED or planned for upcoming features.
 * `id`: ArkhamDB loader, class card spreads, unique card handling
 * `alternate_ids`: ArkhamDB loader, class card spreads
@@ -197,8 +196,8 @@ This section lists the uses for each field, either already in SCED or planned fo
 * `doomThreshold`/etc: No current uses
 * `locationFront`/locationBack: Automatic location connections, victory area calculator, clue spawning
 
-## Examples
-### Roland Banks
+# Examples
+## Roland Banks
 
 ```
 {
@@ -218,7 +217,7 @@ This section lists the uses for each field, either already in SCED or planned fo
 }
 ```
 
-### Roland Banks Minicard
+## Roland Banks Minicard
 ```
 {
   "id": "01001-m",
@@ -230,7 +229,7 @@ This section lists the uses for each field, either already in SCED or planned fo
 }
 ```
 
-### Paranoia
+## Paranoia
 ```
 {
   "id": "01097",
@@ -246,7 +245,7 @@ This section lists the uses for each field, either already in SCED or planned fo
 }
 ```
 
-### Shrivelling, Level 3
+## Shrivelling, Level 3
 ```
 {
   "id": "02154",
@@ -268,7 +267,7 @@ This section lists the uses for each field, either already in SCED or planned fo
 }
 ```
 
-### .45 Thompson, Level 0
+## .45 Thompson, Level 0
 ```
 {
   "id": "05115",
@@ -289,7 +288,7 @@ This section lists the uses for each field, either already in SCED or planned fo
 }
 ```
 
-### Arcane Initiate, Level 3
+## Arcane Initiate, Level 3
 ```
 {
   "id": "03271",
@@ -316,7 +315,7 @@ This section lists the uses for each field, either already in SCED or planned fo
 }
 ```
 
-### Northside (Night of the Zealot)
+## Northside (Night of the Zealot)
 ```
 {
   "id": "01134",
@@ -342,7 +341,7 @@ This section lists the uses for each field, either already in SCED or planned fo
 }
 ```
 
-### Arkham Woods, Tangled Thicket (Night of the Zealot)
+## Arkham Woods, Tangled Thicket (Night of the Zealot)
 ```
 {
   "id": "01154",
