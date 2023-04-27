@@ -15,7 +15,10 @@ This is a TTS bug. To fix it, have everyone stay in the game and have the host r
 
 # Getting Around the Mod
 ## Where are the bonded cards / upgrade sheets?
-In the upper-left corner of the table, you can find the Playercard Panel. It contains buttons for these. You'll find them in the object with a B on it.
+In the upper-left corner of the table, you can find the Playercard Panel. It contains buttons for these.
+
+## I've heard of \<fan-made tool for the mod\>. Where can I find it?
+Chances are that it is spawnable via the option panel. It can be found in the bottom right corner (gear icon).
 
 ## Can I change the image for the play area (where the locations go)?
 Yes. Open the options (gear icon at the bottom right) and look for "Custom Playmat Images". This tool contains images for each scenario.
@@ -29,4 +32,4 @@ Not currently.
 To attach two cards to each other, take the two cards you want attached and position them. Then go to the sidebar on the left side of the screen, go to the Combine tool, and click Attach. Click and hold on the bottom card, and let go over the top card to attach the bottom card to the top one. Be sure to change back to the grab tool. To reverse this, go back to Attach, click and hold on the card and let go over blank table space.
 
 ## There's some very new player cards that are supposed to be in the mod, but they aren't with the other cards?
-If they're incredibly recent, leaked, or print-and-play beta cards, you should check the Leaked Item deckbox, it's the purple box over by the newspaper, between the Barkham Cat and the Archive Gun.
+If they're incredibly recent, leaked, or print-and-play beta cards, you should check the Leaked Item deckbox, it's the purple box over by the newspaper, between the Barkham Cat and the Encounter Sets Gun.
