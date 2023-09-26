@@ -63,6 +63,8 @@ end
 ```
 While these are similar at the core, isolating access to SomeObj within the API removes the direct coupling, providing a control point for refactoring, limiting access, and single-point definition of other GUIDs.
 
+API files should be `require`'d at the top of the file/scope and alphabetically sorted.
+
 # Soft Requirements
 ## Limit Use of Tags
 While tags are a very useful feature of TTS, excessive use can become unwieldy. Tags should be added only when they are the best (or only) choice for the feature being implemented.
