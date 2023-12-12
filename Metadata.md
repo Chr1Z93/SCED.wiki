@@ -57,6 +57,18 @@ The card type.  Possible values:
 * Act
 * Agenda
 
+### slot: String
+
+The slots this card takes up (omitted if none).  Possible values include:
+* Hand
+* Hand x2
+* Arcane
+* Arcane x2
+* Ally
+* Body
+* Accessory
+* **_Multi-slot special case_**: If a card has multiple slots (other than the 'x2' options), they should be listed as a single string separated by a | character.  Example: “Ally|Arcane” or “Hand x2|Arcane”
+
 ### class: String
 
 The card’s class name.  If a card has no class (such as an investigator signature card) this should be omitted.  Minicards will also have no class.  Possible values:
@@ -233,6 +245,7 @@ This section lists the uses for each field, either already in SCED or planned fo
 * `id`: ArkhamDB loader, class card spreads, unique card handling
 * `alternate_ids`: ArkhamDB loader, class card spreads
 * `type`: Class card spreads
+* `slot`: No current uses
 * `class`: Class card spreads, playmat investigator triggers
 * `traits`: ArkhamDB loader
 * `startsInPlay`: ArkhamDB loader
