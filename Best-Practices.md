@@ -37,8 +37,7 @@ This style is fragile, for a number of reasons:
 To avoid this, SCED uses an API pattern which provides a delegate to the object.
 
 **SomeObjApi.ttslua**
-
-```
+```lua
 do
  local someObjGuid = "abc123"
  local SomeObjApi = {}
@@ -54,7 +53,7 @@ end
 ```
 
 **MyObj.ttslua**
-```
+```lua
 local someObjApi = require("src/core/SomeObjApi")
 
 function doSomethingElse()
