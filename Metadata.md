@@ -348,56 +348,6 @@ This section lists the uses for each field, either already in SCED or planned fo
 }
 ```
 
-## Roland's .38 Special
-
-```
-{
-  "id": "01006",
-  "alternate_ids": [
-    "01506"
-  ],
-  "type": "Asset",
-  "slot": "Hand",
-  "class": "Neutral",
-  "cost": 3,
-  "traits": "Item. Weapon. Firearm.",
-  "combatIcons": 1,
-  "agilityIcons": 1,
-  "wildIcons": 1,
-  "uses": [
-    {
-      "count": 4,
-      "type": "Ammo",
-      "token": "resource"
-    }
-  ],
-  "cycle": "Core"
-}
-```
-
-## Cover Up
-
-```
-{
-  "id": "01007",
-  "alternate_ids": [
-    "01507"
-  ],
-  "type": "Treachery",
-  "class": "Neutral",
-  "traits": "Task.",
-  "weakness": true,
-  "uses": [
-    {
-      "count": 3,
-      "type": "Clue",
-      "token": "clue"
-    }
-  ],
-  "cycle": "Core"
-}
-```
-
 ## Paranoia
 
 ```
@@ -421,6 +371,7 @@ This section lists the uses for each field, either already in SCED or planned fo
 {
   "id": "02154",
   "type": "Asset",
+  "slot": "Arcane",
   "class": "Mystic",
   "cost": 3,
   "level": 3,
@@ -444,6 +395,7 @@ This section lists the uses for each field, either already in SCED or planned fo
 {
   "id": "05115",
   "type": "Asset",
+  "slot": "Hand x2",
   "class": "Guardian|Rogue",
   "cost": 6,
   "level": 0,
@@ -466,6 +418,7 @@ This section lists the uses for each field, either already in SCED or planned fo
 {
   "id": "03271",
   "type": "Asset",
+  "slot": "Ally",
   "class": "Mystic",
   "cost": 0,
   "level": 3,
