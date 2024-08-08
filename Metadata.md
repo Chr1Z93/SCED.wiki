@@ -206,7 +206,6 @@ This field should only be used for investigator cards. It contains a table of "c
 
 ```json
 {
-  ...,
   "signatures": [
     {
       "06010": 1,
@@ -214,7 +213,6 @@ This field should only be used for investigator cards. It contains a table of "c
       "06012": 1
     }
   ],
-  ...
 }
 ```
 
