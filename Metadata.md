@@ -127,7 +127,7 @@ If this card is a **Hidden** treachery. Only present if the value is true.
 
 This field contains a list of cards which are bonded to this card, and the count which will be included when a deck is loaded. These are currently only used by the ArkhamDB Importer and due to complexity they are omitted here. If you are interested in exploring this data structure, reviewing Ms. Doyle along with Hope, Zeal, and Augur is a good place to do so.
 
-### uses: List of Structure
+### uses: List of Structures
 
 This field contains instructions for tokens which should be spawned when a card is placed in the appropriate play area. It is a **list of structures** with the following fields. Note that `count `and `countPerInvestigator `can exist in the same entry.
 
@@ -173,9 +173,53 @@ For customizable cards such as Runic Axe, holds detail on the available upgrades
 
 The campaign cycle this card was released in. This is used for official content, and for player cards only. It is omitted for all other cases.
 
-### locationFront
+### extraToken: String
 
-locationBack: Structure
+This field should only be used for investigator cards. It controls what kind of action / ability token(s) are spawned for the investigator when placing them on the playermat. The value will be used as symbol, the background will always be the class color of the investigator (see “class” field). Possible values (as of mod version 3.9.1):
+* Activate
+* Engage
+* Evade
+* Explore
+* Fight
+* FreeTrigger
+* Investigate
+* Move
+* None (-> if no token should be spawned)
+* Parley
+* PlayItem
+* Reaction
+* Resource
+* Scan
+* Spell
+* Tome
+* Guardian
+* Mystic
+* Neutral
+* Rogue
+* Seeker
+* Survivor
+* **_Multiple abilities / actions special case_**: If an investigator is supposed to get multiple action / ability tokens, they should be listed as a single string separated by a | character. Example: “Reaction|FreeTrigger”
+
+### signatures: Structure
+
+This field should only be used for investigator cards. It contains a table of "cardId" to "count" of signature cards. Example (Tony Morgan):
+
+```json
+{
+  ...,
+  "signatures": [
+    {
+      "06010": 1,
+      "06011": 2,
+      "06012": 1
+    }
+  ],
+  ...
+}
+```
+
+### locationFront, locationBack: Structure
+
 Location-specific information. `locationFront `and `locationBack `share the same structure:
 * victory: Number
   * Victory value for one side of the location
