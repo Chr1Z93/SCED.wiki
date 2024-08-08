@@ -200,6 +200,13 @@ This field should only be used for investigator cards. It controls what kind of 
 * Survivor
 * **_Multiple abilities / actions special case_**: If an investigator is supposed to get multiple action / ability tokens, they should be listed as a single string separated by a | character. Example: “Reaction|FreeTrigger”
 
+Since the tokens support two symbols each, you can define both with a separation via `/`. Example from Tony Morgan:
+```json
+{
+  "extraToken": "Fight/Engage",
+}
+```
+
 ### signatures: Structure
 
 This field should only be used for investigator cards. It contains a table of "cardId" to "count" of signature cards. Example (Tony Morgan):
