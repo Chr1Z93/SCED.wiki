@@ -200,6 +200,13 @@ This field should only be used for investigator cards. It controls what kind of 
 * Survivor
 * **_Multiple abilities / actions special case_**: If an investigator is supposed to get multiple action / ability tokens, they should be listed as a single string separated by a | character. Example: “Reaction|FreeTrigger”
 
+Since the tokens support two symbols each, you can define both with a separation via `/`. Example from Tony Morgan:
+```json
+{
+  "extraToken": "Fight/Engage",
+}
+```
+
 ### signatures: Structure
 
 This field should only be used for investigator cards. It contains a table of "cardId" to "count" of signature cards. Example (Tony Morgan):
@@ -375,6 +382,7 @@ This section lists the uses for each field, either already in SCED or planned fo
 {
   "id": "02154",
   "type": "Asset",
+  "slot": "Arcane",
   "class": "Mystic",
   "cost": 3,
   "level": 3,
@@ -398,6 +406,7 @@ This section lists the uses for each field, either already in SCED or planned fo
 {
   "id": "05115",
   "type": "Asset",
+  "slot": "Hand x2",
   "class": "Guardian|Rogue",
   "cost": 6,
   "level": 0,
@@ -420,6 +429,7 @@ This section lists the uses for each field, either already in SCED or planned fo
 {
   "id": "03271",
   "type": "Asset",
+  "slot": "Ally",
   "class": "Mystic",
   "cost": 0,
   "level": 3,
