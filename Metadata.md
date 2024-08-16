@@ -303,22 +303,24 @@ This section lists the uses for each field, either already in SCED or planned fo
 * `slot`: No current uses
 * `class`: Player Card Panel, playermat investigator triggers
 * `traits`: Deck Importer
-* `startsInHand`: Deck Importer
-* `startsInPlay`: Deck Importer
 * `cost`: No current uses
 * `level`: Player Card Panel
+* `startsInHand`: Deck Importer
+* `startsInPlay`: Deck Importer
 * `permanent`: Deck Importer
 * `weakness`: Deck Importer, playermat discard handling
 * `basicWeaknessCount`: Random weakness generator
+* `classRestriction`: Deck Importer
+* `modeRestriction`: Deck Importer
 * `hidden`: Encounter card draw handling, playermat discard from hand
-* `bonded`: Deck Importer
-* `uses`: Token spawning for all cards
 * `willpowerIcons`/etc: playermat investigator triggers
 * `dynamicIcons`: No current uses
 * `negativeIcons`: No current uses
-* `customizations`: customizable cards
+* `bonded`: Deck Importer
+* `uses`: Token spawning for all cards
 * `victory`: Victory Display
 * `doomThreshold`: Doom Counter broadcasting
+* `customizations`: customizable cards
 * `cycle`: AllCardsBag Index
 * `extraToken`: Playermat token spawning
 * `signatures`: Player Card Panel
