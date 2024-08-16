@@ -91,13 +91,13 @@ The card’s class name. If a card has no class (such as an investigator signatu
 
 A single string listing the card’s traits separated by period and space (“. “). This should be identical to the trait line on the card, e.g. “Item. Weapon. Melee.”
 
-### startsInPlay: Boolean
-
-This card starts the game in play. Only present if true.
-
 ### startsInHand: Boolean
 
 This card starts the game in its owner’s hand. Only present if true.
+
+### startsInPlay: Boolean
+
+This card starts the game in play. Only present if true.
 
 ### cost: Number
 
@@ -290,28 +290,32 @@ Undefined modifiers ("-X") should be set to "-999".
 # Applications
 
 This section lists the uses for each field, either already in SCED or planned for upcoming features.
-* `id`: ArkhamDB loader, class card spreads, unique card handling
-* `alternate_ids`: ArkhamDB loader, class card spreads
-* `type`: Class card spreads
+* `id`: Deck Importer, Player Card Panel, unique card handling
+* `alternate_ids`: Deck Importer, Player Card Panel
+* `type`: Player Card Panel
 * `slot`: No current uses
-* `class`: Class card spreads, playmat investigator triggers
-* `traits`: ArkhamDB loader
-* `startsInPlay`: ArkhamDB loader
-* `startsInHand`: ArkhamDB loader
+* `class`: Player Card Panel, playermat investigator triggers
+* `traits`: Deck Importer
+* `startsInHand`: Deck Importer
+* `startsInPlay`: Deck Importer
 * `cost`: No current uses
-* `level`: Class card spreads
-* `permanent`: ArkhamDB loader
-* `weakness`: ArkhamDB loader, playmat discard handling
+* `level`: Player Card Panel
+* `permanent`: Deck Importer
+* `weakness`: Deck Importer, playermat discard handling
 * `basicWeaknessCount`: Random weakness generator
-* `hidden`: Encounter card draw handling
-* `bonded`: ArkhamDB loader
+* `hidden`: Encounter card draw handling, playermat discard from hand
+* `bonded`: Deck Importer
 * `uses`: Token spawning for all cards
-* `willpowerIcons`/etc: Playmat investigator triggers
+* `willpowerIcons`/etc: playermat investigator triggers
 * `dynamicIcons`: No current uses
 * `negativeIcons`: No current uses
-* `victory`: Victory area calculator
-* `doomThreshold`/etc: No current uses
-* `locationFront`/locationBack: Automatic location connections, victory area calculator, clue spawning
+* `customizations`: customizable cards
+* `victory`: Victory Display
+* `doomThreshold`: Doom Counter broadcasting
+* `cycle`: AllCardsBag Index
+* `extraToken`: Playermat token spawning
+* `signatures`: Player Card Panel
+* `locationFront`/`locationBack`: Automatic location connections, Victory Display, clue spawning
 
 # Examples
 
