@@ -225,7 +225,7 @@ This field should only be used for investigator cards. It contains a table of "c
 
 ### locationFront, locationBack: Structure
 
-Location-specific information. `locationFront `and `locationBack `share the same structure:
+Location-specific information. `locationFront` and `locationBack` share the same structure:
 * victory: Number
   * Victory value for one side of the location
 * icons: String
@@ -237,7 +237,7 @@ Location-specific information. `locationFront `and `locationBack `share the same
 
 ## Location Icons
 
-`icons `and `connections `define icon information for `locations`. icons holds the location's identifying icons (upper left), and `connections `the locations which this one connects to (bottom of the card). Each can have multiple values, including the printed icons and extra values from traits to support "connected to each X" card effects. These are collectively all "icons" even if it's not a printed icon.
+`icons` and `connections` define icon information for `locations`. icons holds the location's identifying icons (upper left), and `connections` the locations which this one connects to (bottom of the card). Each can have multiple values, including the printed icons and extra values from traits to support "connected to each X" card effects. These are collectively all "icons" even if it's not a printed icon.
 
 The specific names used for each icon are not relevant, but they must match for SCED code to make sense of them. If you are working on a custom scenario and want to use "sq" instead of Square that's fine, so long as every other location also uses "sq". Official content will always use the icons from the list below:
 
