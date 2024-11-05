@@ -34,7 +34,13 @@ Yes. Open the options (gear icon at the bottom right) and look for "Custom Playm
 If you want to use your own image, look in the upper-left corner of the playmat for the "Playmat Panel".
 
 ## Can I change the image of the player mats or change their size (where the player cards go)?
-Not currently.
+The size can not be changed, but the image / texture can.
+
+When an investigator card is placed in the investigator area of a player mat, the player mat image will automatically change to a class-specific image (this can be disabled in the options).
+
+You can also manually choose a specific texture via the player mat specific options (click the gear icon on the left or right of the player mat, near your set-aside area).
+
+Additionally, the asset slots that are displayed on the mat can be edited by enabling "Slot Edit Mode" in that menu.
 
 ## Is there a way to attach cards to each other?
 To attach two cards to each other, take the two cards you want attached and position them. Then go to the sidebar on the left side of the screen, go to the Combine tool, and click Attach. Click and hold on the bottom card, and let go over the top card to attach the bottom card to the top one. Be sure to change back to the grab tool. To reverse this, go back to Attach, click and hold on the card and let go over blank table space.
