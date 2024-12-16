@@ -10,7 +10,7 @@ Source files should use camel case with two-space indents.
 Code should adhere to general good coding practices. Variables should be clearly named and locally scoped, functions should be small and focused, etc.
 
 ## No Extraneous Files in PRs
-TTS often applies odd rounding or other minor changes to objects, which can cause files to differ even if you haven't edited them.
+TTS often applies odd rounding or other minor changes to objects, which can cause files to differ even if you haven't edited them. While TTSModManager has been designed to correct most of these, some may occasionally slip through. Any that do should be removed from commits so that PRs only contain files relevant to the change being made.
 
 ## No Script Code on Objects
 Source code should be in a separate file in the `src/` tree, and not placed directly in the TTS objects. The Lua script on TTS objects should be nothing more than a `require()` statement which includes the code for that object.
