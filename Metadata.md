@@ -159,8 +159,10 @@ If a card _other than a Location_ has a Victory X value, including Victory 0, it
 
 ### doomThreshold
 
-doomThresholdPerInvestigator
-clueThreshold
+doomThresholdPerInvestigator: Number
+
+clueThreshold: Number
+
 clueThresholdPerInvestigator: Number
 
 For Acts and Agendas (only) holds the appropriate advancement thresholds. These fields may be combined, for example an Agenda where the doom is increased by 1 per investigator, both fields would be set.
