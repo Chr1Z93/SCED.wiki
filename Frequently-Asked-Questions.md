@@ -17,19 +17,22 @@ This is a TTS bug. To fix it, have everyone stay in the game and have the host r
 ## Where are the bonded cards / upgrade sheets?
 In the upper-left corner of the table, you can find the Playercard Panel. It contains buttons for these ("Other" section).
 
-<img src="https://user-images.githubusercontent.com/97286811/234834889-6e00a474-8721-4ead-88dd-080f9d7a5be2.png" alt= “” height="300">
+<img src="https://user-images.githubusercontent.com/97286811/234834889-6e00a474-8721-4ead-88dd-080f9d7a5be2.png" alt= “” height="500">
 
 ## I've heard of \<fan-made tool for the mod\>. Where can I find it?
 Chances are that it is spawnable via the option panel. It can be found in the bottom right corner (gear icon). Alternatively, they might be placed in the barrel in the bottom right corner of the table.
 
-<img src="https://user-images.githubusercontent.com/97286811/234834685-31ff25ad-46dd-430a-bb11-f2fb9a02df6f.png" alt= “” height="300">
-<img src="https://user-images.githubusercontent.com/97286811/234836145-16adc098-e9ca-4ec0-a889-e07d9e9d8cd6.png" alt= “” height="300">
+<img src="https://user-images.githubusercontent.com/97286811/234834685-31ff25ad-46dd-430a-bb11-f2fb9a02df6f.png" alt= “” height="500">
+<img src="https://user-images.githubusercontent.com/97286811/234836145-16adc098-e9ca-4ec0-a889-e07d9e9d8cd6.png" alt= “” height="500">
 
 ## Can I change the image for the play area (where the locations go)?
-Yes. Open "Play Area Image Gallery" and select a fitting image. At the top you will find the option to supply your own image if you wish so. Note that the "Option Panel" also has an option to automatically pick an image when a scenario is placed.
+Yes. Open "Play Area Image Gallery" and select a fitting image. At the top you will find the option to supply your own image if you wish so.
 
 <img src="https://github.com/user-attachments/assets/c6e6b012-f00e-4df6-ab04-bad6c691c856" alt= “” height="500">
 <img src="https://github.com/user-attachments/assets/3bf67390-9dd8-4562-a231-aa238f958881" alt= “” height="500">
+
+Note that the "Option Panel" also has an option to automatically pick an image when a scenario is placed.
+
 <img src="https://github.com/user-attachments/assets/80ea8289-dbb2-4095-9f40-0ee57597ee81" alt= “” height="100">
 
 ## Can I change the image of the player mats or change their size (where the player cards go)?
