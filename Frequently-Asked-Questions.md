@@ -40,8 +40,13 @@ Yes. Open "Play Area Image Gallery" and select a fitting image. At the top you w
 If you want to use your own image, look in the upper-left corner of the playmat for the "Playmat Panel".
 
 ## Can I change the image of the player mats or change their size (where the player cards go)?
-They will automatically load a matching texture when you place an investigator. You can disable this (or choose a specific texture yourself) from the personal option panel on your mat (small gear icon).
-The size can not be adjusted.
+The size can not be changed, but the image / texture can.
+
+When an investigator card is placed in the investigator area of a player mat, the player mat image will automatically change to a class-specific image (this can be disabled in the options).
+
+You can also manually choose a specific texture via the player mat specific options (click the gear icon on the left or right of the player mat, near your set-aside area).
+
+Additionally, the asset slots that are displayed on the mat can be edited by enabling "Slot Edit Mode" in that menu.
 
 ![alt text](image-3.png)
 
