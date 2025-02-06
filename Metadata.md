@@ -111,6 +111,10 @@ The level of the card, 0-5. If a card has no level (such as an encounter card or
 
 Whether this card is a Permanent. Value should be true or false (note that this is not a string, so it should not have quotes) and will only be present if the value is true.
 
+### specialist: String
+
+If a card has specialist restrictions, they should be listed here as a single string separated by a | character. Example: “Drifter|Performer”
+
 ### weakness: Boolean
 
 Whether this card is a Weakness. Value should be true or false (note that this is not a string, so it should not have quotes) and will only be present if the value is true.
@@ -136,6 +140,8 @@ This field contains instructions for tokens which should be spawned when a card 
   * `clue`
   * `doom`
   * `horror`
+  * `damage`
+  * `universalActionAbility`
 * `type`: A descriptive name for the type of use being spawned, such as "Ammo", "Secret", etc. This should be the singular form of the type, capitalized, e.g. "Charge" not "Charges" or "charge". For tokens without specific names, use a capitalized version of the token such as “Doom”, "Clue", etc. This field must be exact, as code may rely on it for certain operations.
 * `count`: How many of the tokens should be spawned
 * `countPerInvestigator`: How many tokens should be spawned per investigator in the game
@@ -300,14 +306,15 @@ This section lists the uses for each field, either already in SCED or planned fo
 * `id`: Deck Importer, Player Card Panel, unique card handling
 * `alternate_ids`: Deck Importer, Player Card Panel
 * `type`: Player Card Panel
-* `slot`: No current uses
+* `slot`: Search-A-Card
 * `class`: Player Card Panel, playermat investigator triggers
 * `traits`: Deck Importer
-* `cost`: No current uses
+* `cost`: Search-A-Card
 * `level`: Player Card Panel
 * `startsInHand`: Deck Importer
 * `startsInPlay`: Deck Importer
 * `permanent`: Deck Importer
+* `specialist`: Search-A-Card
 * `weakness`: Deck Importer, playermat discard handling
 * `basicWeaknessCount`: Random weakness generator
 * `classRestriction`: Deck Importer

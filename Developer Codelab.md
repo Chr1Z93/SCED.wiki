@@ -22,6 +22,8 @@ There are a number of tools which you’ll have to install before you can start 
 3. Git of some flavor.
 4. [TTSModManager](https://github.com/argonui/TTSModManager/releases).  This is the custom tool we use to decompose and assemble the mod
 
+Note: While working with the VS Code plugin is recommended for beginners, it comes with some issues and is thus not used by "advanced" developers.
+
 # Codelabs
 There are three codelabs presented here.
 * Codelab 1, Moving an Object: This will teach you how to set up the repository, use our tools to assemble and decompose the mod, and make a change

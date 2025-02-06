@@ -20,13 +20,19 @@ In the upper-left corner of the table, you can find the Playercard Panel. It con
 <img src="https://user-images.githubusercontent.com/97286811/234834889-6e00a474-8721-4ead-88dd-080f9d7a5be2.png" alt= “” height="300">
 
 ## I've heard of \<fan-made tool for the mod\>. Where can I find it?
-Chances are that it is spawnable via the option panel. It can be found in the bottom right corner (gear icon).
+Chances are that it is spawnable via the option panel. It can be found in the bottom right corner (gear icon). Alternatively, they might be placed in the barrel in the bottom right corner of the table.
 
 <img src="https://user-images.githubusercontent.com/97286811/234834685-31ff25ad-46dd-430a-bb11-f2fb9a02df6f.png" alt= “” height="300">
 <img src="https://user-images.githubusercontent.com/97286811/234836145-16adc098-e9ca-4ec0-a889-e07d9e9d8cd6.png" alt= “” height="300">
 
 ## Can I change the image for the play area (where the locations go)?
-Yes. Open the options (gear icon at the bottom right) and look for "Custom Playmat Images". This tool contains images for each scenario.
+Yes. Open "Play Area Image Gallery" and select a fitting image. At the top you will find the option to supply your own image if you wish so. Note that the "Option Panel" also has an option to automatically pick an image when a scenario is placed.
+
+![](image.png)
+
+![alt text](image-1.png)
+
+![alt text](image-2.png)
 
 <img src="https://user-images.githubusercontent.com/97286811/234835028-497e1b73-d453-4183-8efd-315dd46cc96f.png" alt= “” height="300">
 <img src="https://user-images.githubusercontent.com/97286811/234835068-a7125272-0025-4d48-a1f0-8e6ff8d82aa5.png" alt= “” height="300">
@@ -34,12 +40,17 @@ Yes. Open the options (gear icon at the bottom right) and look for "Custom Playm
 If you want to use your own image, look in the upper-left corner of the playmat for the "Playmat Panel".
 
 ## Can I change the image of the player mats or change their size (where the player cards go)?
-Not currently.
+They will automatically load a matching texture when you place an investigator. You can disable this (or choose a specific texture yourself) from the personal option panel on your mat (small gear icon).
+The size can not be adjusted.
+
+![alt text](image-3.png)
 
 ## Is there a way to attach cards to each other?
 To attach two cards to each other, take the two cards you want attached and position them. Then go to the sidebar on the left side of the screen, go to the Combine tool, and click Attach. Click and hold on the bottom card, and let go over the top card to attach the bottom card to the top one. Be sure to change back to the grab tool. To reverse this, go back to Attach, click and hold on the card and let go over blank table space.
 
 ## There's some very new player cards that are supposed to be in the mod, but they aren't with the other cards?
-If they're incredibly recent, leaked, or print-and-play beta cards, you should check the Leaked Item deckbox, it's the purple box over by the newspaper, between the Barkham Cat and the Encounter Sets Gun.
+If they're incredibly recent, leaked, or print-and-play beta cards, they might be placed in the "Additional Cards" box or available via a sepearate downloadable item in the "Downloadable Content" menu. If you can't find them, feel free to ask around and someone will be able to help you.
+
+![alt text](image-5.png)
 
 <img src="https://user-images.githubusercontent.com/97286811/234836296-0f28e962-49bb-4e53-8bfb-16438adf0754.png" alt= “” height="300">
