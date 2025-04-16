@@ -43,9 +43,15 @@ To ensure support for all existing tools / scripting, add these tags to the resp
 | Scenario cards (Locations) 	| "Location"             	| ✅           	|
 
 ## Scenario Reference Card
-To trigger the title splash screen, ensure the following:
+To trigger the title splash screen, ensure one of the following:
+
+1) "oldschool" approach
 - Name: "Scenario" (Yes, just literally this string)
 - Description: "Scenario Name" (this is your actual scenario name)
+
+2) Metadata
+- Name: "Scenario Name" (this is your actual scenario name)
+- Metadata should set the `type` to `ScenarioReference` and optionally include token data (see below).
 
 This card can also optionally contain metadata for the Token Arranger in the following format (Example from "The Gathering"):
 
