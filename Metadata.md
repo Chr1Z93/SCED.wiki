@@ -254,55 +254,63 @@ The specific names used for each icon are not relevant, but they must match for 
 
 <table>
   <tr>
-    <td><img src="" alt="Square" width="24"/></td>
+    <td><img src="https://github.com/user-attachments/assets/0665914f-9cf3-412b-b467-850e0ab9ed2e" alt="Square" width="24"/></td>
     <td>Square</td>
   </tr>
   <tr>
-    <td><img src="" alt="Triangle" width="24"/></td>
+    <td><img src="https://github.com/user-attachments/assets/dca73b9d-0d06-4d24-8e5b-50e7ace3681b" alt="Triangle" width="24"/></td>
     <td>Triangle</td>
   </tr>
   <tr>
-    <td><img src="" alt="Hourglass" width="24"/></td>
+    <td><img src="https://github.com/user-attachments/assets/0fd5f8e1-81b7-4dc5-887a-0f3f211e46e8" alt="Hourglass" width="24"/></td>
     <td>Hourglass</td>
   </tr>
   <tr>
-    <td><img src="" alt="Plus" width="24"/></td>
+    <td><img src="https://github.com/user-attachments/assets/380ebd03-2f50-4346-9a3d-0ea9ac89ecf2" alt="Plus" width="24"/></td>
     <td>Plus</td>
   </tr>
   <tr>
-    <td><img src="" alt="Diamond" width="24"/></td>
+    <td><img src="https://github.com/user-attachments/assets/bbcdf538-333a-40f0-ae9c-f5f00b4d3b3d" alt="Diamond" width="24"/></td>
     <td>Diamond</td>
   </tr>
   <tr>
-    <td><img src="" alt="Circle" width="24"/></td>
+    <td><img src="https://github.com/user-attachments/assets/16666591-a8b1-4baf-aba5-09f451a83012" alt="Circle" width="24"/></td>
     <td>Circle</td>
   </tr>
   <tr>
-    <td><img src="" alt="Crescent" width="24"/></td>
+    <td><img src="https://github.com/user-attachments/assets/c5ec3ff6-ab1e-47f5-89c3-61915586fef6" alt="Crescent" width="24"/></td>
     <td>Crescent</td>
   </tr>
   <tr>
-    <td><img src="" alt="SlantedEquals" width="24"/></td>
+    <td><img src="https://github.com/user-attachments/assets/de2f17df-9180-4645-84be-e1d691eda128" alt="Tee" width="24"/></td>
+    <td>Tee</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/bdb6828b-4dbe-4184-9ccb-a9a8b5cc087e" alt="Spade" width="24"/></td>
+    <td>Spade</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/be21e57b-94de-4302-af5d-192bae7ec46d" alt="SlantedEquals" width="24"/></td>
     <td>SlantedEquals</td>
   </tr>
   <tr>
-    <td><img src="" alt="Star" width="24"/></td>
+    <td><img src="https://github.com/user-attachments/assets/72d84c60-6915-4005-91a8-ee4a859cb04c" alt="Star" width="24"/></td>
     <td>Star</td>
   </tr>
   <tr>
-    <td><img src="" alt="Heart" width="24"/></td>
+    <td><img src="https://github.com/user-attachments/assets/a1d8bfd0-c067-4be1-ac8f-6be3433a409a" alt="Heart" width="24"/></td>
     <td>Heart</td>
   </tr>
   <tr>
-    <td><img src="" alt="Tilde" width="24"/></td>
+    <td><img src="https://github.com/user-attachments/assets/258d042a-8be1-400d-8d90-233c3dff0038" alt="Tilde" width="24"/></td>
     <td>Tilde</td>
   </tr>
   <tr>
-    <td><img src="" alt="Apostrophe" width="24"/></td>
+    <td><img src="https://github.com/user-attachments/assets/236ebe9c-1845-466e-92e1-26e5c81f5158" alt="Apostrophe" width="24"/></td>
     <td>Apostrophe</td>
   </tr>
   <tr>
-    <td><img src="" alt="Clover" width="24"/></td>
+    <td><img src="https://github.com/user-attachments/assets/b3873481-91d7-4f56-83c4-1548d941cc19" alt="Clover" width="24"/></td>
     <td>Clover</td>
   </tr>
 </table>
