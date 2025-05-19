@@ -73,6 +73,7 @@ The slots this card takes up (omitted if none). Possible values include:
 * Ally
 * Body
 * Accessory
+* Tarot
 * **_Multi-slot special case_**: If a card has multiple slots (other than the 'x2' options), they should be listed as a single string separated by a | character. Example: “Ally|Arcane” or “Hand x2|Arcane”
 
 ### class: String
