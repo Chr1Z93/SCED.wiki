@@ -249,32 +249,76 @@ Location-specific information. `locationFront` and `locationBack` share the same
 
 The specific names used for each icon are not relevant, but they must match for SCED code to make sense of them. If you are working on a custom scenario and want to use "sq" instead of Square that's fine, so long as every other location also uses "sq". Official content will always use the icons from the list below:
 
-* Printed Icons
-  * Square
-  * Triangle
-  * Hourglass
-  * Plus
-  * Diamond
-  * Circle
-  * Crescent
-  * SlantedEquals
-  * Star
-  * Heart
-  * Tilde
-  * Apostrophe
-  * Clover
-* Trait Icons
-  * ArkhamWoods
-  * ExhibitHall
-  * DivergingPath
-  * AlteredPath
-  * GroundFloor
-  * SecondFloor
-  * ThirdFloor
-  * Basement
-  * EnchantedWoods
-  * Cave
-  * RitualSite
+### Printed Icons
+
+<table>
+  <tr>
+    <td><img src="" alt="Square" width="24"/></td>
+    <td>Square</td>
+  </tr>
+  <tr>
+    <td><img src="" alt="Triangle" width="24"/></td>
+    <td>Triangle</td>
+  </tr>
+  <tr>
+    <td><img src="" alt="Hourglass" width="24"/></td>
+    <td>Hourglass</td>
+  </tr>
+  <tr>
+    <td><img src="" alt="Plus" width="24"/></td>
+    <td>Plus</td>
+  </tr>
+  <tr>
+    <td><img src="" alt="Diamond" width="24"/></td>
+    <td>Diamond</td>
+  </tr>
+  <tr>
+    <td><img src="" alt="Circle" width="24"/></td>
+    <td>Circle</td>
+  </tr>
+  <tr>
+    <td><img src="" alt="Crescent" width="24"/></td>
+    <td>Crescent</td>
+  </tr>
+  <tr>
+    <td><img src="" alt="SlantedEquals" width="24"/></td>
+    <td>SlantedEquals</td>
+  </tr>
+  <tr>
+    <td><img src="" alt="Star" width="24"/></td>
+    <td>Star</td>
+  </tr>
+  <tr>
+    <td><img src="" alt="Heart" width="24"/></td>
+    <td>Heart</td>
+  </tr>
+  <tr>
+    <td><img src="" alt="Tilde" width="24"/></td>
+    <td>Tilde</td>
+  </tr>
+  <tr>
+    <td><img src="" alt="Apostrophe" width="24"/></td>
+    <td>Apostrophe</td>
+  </tr>
+  <tr>
+    <td><img src="" alt="Clover" width="24"/></td>
+    <td>Clover</td>
+  </tr>
+</table>
+
+
+### Trait Icons
+* ArkhamWoods
+* ExhibitHall
+* DivergingPath
+* AlteredPath
+* GroundFloor
+* SecondFloor
+* ThirdFloor
+* Basement
+* EnchantedWoods
+* Cave
+* RitualSite
 
 ## Scenario Reference Card
 
