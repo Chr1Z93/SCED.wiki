@@ -209,7 +209,9 @@ This field should only be used for investigator cards. It controls what kind of 
 * Survivor
 * **_Multiple abilities / actions special case_**: If an investigator is supposed to get multiple action / ability tokens, they should be listed as a single string separated by a | character. Example: “Reaction|FreeTrigger”
 
-Since the tokens support two symbols each, you can define both with a separation via `/`. Example from Tony Morgan:
+Since the tokens support two symbols each, you can define both with a separation via `/`.
+
+Example (Tony Morgan):
 ```json
 {
   "extraToken": "Fight/Engage",
@@ -218,7 +220,9 @@ Since the tokens support two symbols each, you can define both with a separation
 
 ### signatures: Structure
 
-This field should only be used for investigator cards. It contains a table of "cardId" to "count" of signature cards. Example (Tony Morgan):
+This field should only be used for investigator cards. It contains a table of "cardId" to "count" of signature cards.
+
+Example (Tony Morgan):
 
 ```json
 {
@@ -354,7 +358,9 @@ Undefined modifiers ("-X") should be set to "-999".
 To temporarily disable automatic connection drawing from the PlayArea, add this to the metadata of the scenario reference card:
 
 ```json
+{
   "disableConnections": true,
+}
 ```
 
 [Example](https://github.com/argonui/SCED/wiki/Metadata#echoes-of-the-past-scenario-reference-card)
@@ -396,7 +402,7 @@ This section lists the uses for each field, either already in SCED or planned fo
 
 ## Roland Banks
 
-```
+```json
 {
   "id": "01001",
   "alternate_ids": [
@@ -416,7 +422,7 @@ This section lists the uses for each field, either already in SCED or planned fo
 
 ## Roland Banks Minicard
 
-```
+```json
 {
   "id": "01001-m",
   "alternate_ids": [
@@ -429,7 +435,7 @@ This section lists the uses for each field, either already in SCED or planned fo
 
 ## Paranoia
 
-```
+```json
 {
   "id": "01097",
   "alternate_ids": [
@@ -446,7 +452,7 @@ This section lists the uses for each field, either already in SCED or planned fo
 
 ## Shrivelling, Level 3
 
-```
+```json
 {
   "id": "02154",
   "type": "Asset",
@@ -470,7 +476,7 @@ This section lists the uses for each field, either already in SCED or planned fo
 
 ## .45 Thompson, Level 0
 
-```
+```json
 {
   "id": "05115",
   "type": "Asset",
@@ -493,7 +499,7 @@ This section lists the uses for each field, either already in SCED or planned fo
 
 ## Arcane Initiate, Level 3
 
-```
+```json
 {
   "id": "03271",
   "type": "Asset",
@@ -522,7 +528,7 @@ This section lists the uses for each field, either already in SCED or planned fo
 
 ## Northside (Night of the Zealot)
 
-```
+```json
 {
   "id": "01134",
   "type": "Location",
@@ -549,7 +555,7 @@ This section lists the uses for each field, either already in SCED or planned fo
 
 ## Arkham Woods, Tangled Thicket (Night of the Zealot)
 
-```
+```json
 {
   "id": "01154",
   "type": "Location",
@@ -575,7 +581,7 @@ This section lists the uses for each field, either already in SCED or planned fo
 
 ## Echoes of the Past (Scenario Reference Card)
 
-```
+```json
 {
   "id":"03120",
   "type":"ScenarioReference",
