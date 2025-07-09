@@ -349,9 +349,13 @@ These type of cards hold special metadata with information about the modifiers a
 4. - `description`: String
    - `modifier`: Number
 
-The name of the card should be "Scenario" and the description should hold the title of the scenario.
-
 Undefined modifiers ("-X") should be set to "-999".
+
+To temporarily disable automatic connection drawing from the PlayArea, add this to the metadata of the scenario reference card:
+
+```json
+  "disableConnections": true,
+```
 
 [Example](https://github.com/argonui/SCED/wiki/Metadata#echoes-of-the-past-scenario-reference-card)
 
