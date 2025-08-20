@@ -218,6 +218,10 @@ Example (Tony Morgan):
 }
 ```
 
+### starterDeck: String
+
+This field contains the deck ID for ArkhamDB / arkham.build that should be spawned as "starter deck" by the PlayerCard Panel.
+
 ### signatures: Structure
 
 This field should only be used for investigator cards. It contains a table of "cardId" to "count" of signature cards.
