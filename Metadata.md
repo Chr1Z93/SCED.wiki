@@ -160,6 +160,27 @@ Indicates whether the card can gain skill icons under some circumstances. Will o
 
 Indicates whether a card’s icons subtract from the skill value instead of adding to it. Will only be present for Skill cards. Omitted unless the value is true.
 
+### elderSignEffect: Structure
+
+This field contains data about the effect of the 'Elder Sign' token. It should only be used on cards of type 'Investigator'.
+The contained data is `description` and `modifier` of the token effect.
+For effects with variable modifier (for example "+1 for each clue on your location) the `modifier` field can be omitted.
+
+Example:
+
+```json
+{
+  "elderSignEffect": {
+    "description": "+1. If you succeed, heal 1 horror.",
+    "modifier": 1
+  }
+}
+```
+
+### health, sanity : Number
+
+These fields describe the health / sanity of an investigator as number.
+
 ### victory: Number
 
 If a card _other than a Location_ has a Victory X value, including Victory 0, it is placed here. This field will be omitted if the card has no Victory value. See `locationBack `and `locationFront `for details on location victory values.
