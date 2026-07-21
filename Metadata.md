@@ -199,6 +199,10 @@ For Acts and Agendas (only) holds the appropriate advancement thresholds. These 
 
 For customizable cards such as Runic Axe, holds detail on the available upgrades. There is a great deal of other integration required to customizable cards, so detail here is skipped for simplicity.
 
+### handModifier: Number
+
+This field defines if this card should modify the maximum hand size of the controlling player. It is used by the Hand Helper. Positive and negative values are allowed.
+
 ### cycle: String
 
 The campaign cycle this card was released in. This is used for official content, and for player cards only. It is omitted for all other cases.
@@ -418,6 +422,7 @@ This section lists the uses for each field, either already in SCED or planned fo
 * `victory`: Victory Display
 * `doomThreshold`: Doom Counter broadcasting
 * `customizations`: customizable cards
+* `handModifier`: Hand Helper
 * `cycle`: AllCardsBag Index
 * `extraToken`: Playermat token spawning
 * `signatures`: Player Card Panel
