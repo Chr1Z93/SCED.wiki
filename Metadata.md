@@ -12,7 +12,7 @@ TTS tags are placed on each card as additional identifiers besides the type in t
 - **PlayerCard** / **ScenarioCard**
 - **Asset** / **Investigator** / **Minicard** / **Location**
 
-Every card should have one of PlayerCard or ScenarioCard, while Asset, Investigator, Minicard and Location are added to the cards of the appropriate type. So for example, Miskatonic Quad would have the ScenarioCard and Location tags, while Drawn to the Flame would have only the PlayerCard tag.
+Usually, every card should have one of `PlayerCard` or `ScenarioCard`, while `Asset`, `Investigator`, `Minicard` and `Location` are added to the cards of the appropriate type. So for example, Miskatonic Quad would have the `ScenarioCard` and `Location` tags, while Drawn to the Flame would have only the `PlayerCard` tag.
 
 These are stored in the tags field of the TTS object JSON definition, as an array.
 
