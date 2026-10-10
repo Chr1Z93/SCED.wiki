@@ -12,7 +12,7 @@ TTS tags are placed on each card as additional identifiers besides the type in t
 - **PlayerCard** / **ScenarioCard**
 - **Asset** / **Investigator** / **Minicard** / **Location**
 
-Every card should have one of PlayerCard or ScenarioCard, while Asset, Investigator, Minicard and Location are added to the cards of the appropriate type. So for example, Miskatonic Quad would have the ScenarioCard and Location tags, while Drawn to the Flame would have only the PlayerCard tag.
+Usually, every card should have one of `PlayerCard` or `ScenarioCard`, while `Asset`, `Investigator`, `Minicard` and `Location` are added to the cards of the appropriate type. So for example, Miskatonic Quad would have the `ScenarioCard` and `Location` tags, while Drawn to the Flame would have only the `PlayerCard` tag.
 
 These are stored in the tags field of the TTS object JSON definition, as an array.
 
@@ -204,6 +204,10 @@ Additionally, for Act that have a clue requirement but do not ask you to spend t
 ### customizations: Structure
 
 For customizable cards such as Runic Axe, holds detail on the available upgrades. There is a great deal of other integration required to customizable cards, so detail here is skipped for simplicity.
+
+### handModifier: Number
+
+This field defines if this card should modify the maximum hand size of the controlling player. It is used by the Hand Helper. Positive and negative values are allowed.
 
 ### cycle: String
 
@@ -424,6 +428,7 @@ This section lists the uses for each field, either already in SCED or planned fo
 * `victory`: Victory Display
 * `doomThreshold`: Doom Counter broadcasting
 * `customizations`: customizable cards
+* `handModifier`: Hand Helper
 * `cycle`: AllCardsBag Index
 * `extraToken`: Playermat token spawning
 * `signatures`: Player Card Panel
