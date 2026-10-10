@@ -177,7 +177,11 @@ Example:
 }
 ```
 
-### health, sanity : Number
+### handModifier: Number
+
+This field is used by the Hand Helper to calculate the maximum hand size.
+
+### health, sanity: Number
 
 These fields describe the health / sanity of an investigator as number.
 
@@ -185,15 +189,17 @@ These fields describe the health / sanity of an investigator as number.
 
 If a card _other than a Location_ has a Victory X value, including Victory 0, it is placed here. This field will be omitted if the card has no Victory value. See `locationBack `and `locationFront `for details on location victory values.
 
-### doomThreshold
+### doomThreshold, clueTreshold: Number
 
+doomThreshold: Number
 doomThresholdPerInvestigator: Number
 
 clueThreshold: Number
-
 clueThresholdPerInvestigator: Number
 
 For Acts and Agendas (only) holds the appropriate advancement thresholds. These fields may be combined, for example an Agenda where the doom is increased by 1 per investigator, both fields would be set.
+
+Additionally, for Act that have a clue requirement but do not ask you to spend them, the field `keepClues` should be set to `true`.
 
 ### customizations: Structure
 
@@ -241,7 +247,7 @@ Example (Tony Morgan):
 
 ### starterDeck: String
 
-This field contains the deck ID for ArkhamDB / arkham.build that should be spawned as "starter deck" by the PlayerCard Panel.
+This field should only be used for investigator cards and contains the deck ID for ArkhamDB / arkham.build that should be spawned as "starter deck" by the PlayerCard Panel.
 
 ### signatures: Structure
 

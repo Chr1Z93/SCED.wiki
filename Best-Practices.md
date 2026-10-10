@@ -1,40 +1,41 @@
-# General Information
-In order to ensure the SCED code base maintains a high quality we have several best practices which should be followed for any submissions to the mod. These are broadly considered Soft or Hard requirements. Soft requirements are more like guidelines, while you may be asked to change something to follow them most reasonable exceptions will be allowed. Hard requirements are more stringent, and will require a strong reason for exceptions to be approved.
+# Best Practices
 
-Please read these thoroughly, as they will be applied to any submissions during review.
+To keep the SCED codebase maintainable and reviewable, contributors should follow these expectations for every submission. The rules below are split into Hard and Soft requirements.
+
+Soft requirements are guidance: most changes should follow them, and exceptions are allowed when they make sense. Hard requirements are stricter and should only be skipped with a strong justification.
+
+Please read this carefully before submitting changes.
 
 # Hard Requirements
 ## Coding Style
-Source files should use camel case with two-space indents.
+Source files should use camelCase naming and two-space indentation.
 
-Code should adhere to general good coding practices. Variables should be clearly named and locally scoped, functions should be small and focused, etc.
+Code should also follow normal good practices: variables should have clear names, logic should be locally scoped when possible, and functions should be small, focused, and easy to reason about.
 
 ## No Extraneous Files in PRs
-TTS often applies odd rounding or other minor changes to objects, which can cause files to differ even if you haven't edited them. While TTSModManager has been designed to correct most of these, some may occasionally slip through. Any that do should be removed from commits so that PRs only contain files relevant to the change being made.
+Tabletop Simulator can introduce small formatting or object-value changes even when a file was not intentionally edited. TTSModManager helps reduce that noise, but some changes may still slip through. Any accidental or irrelevant changes should be removed before a PR is submitted so that only files relevant to the requested change remain.
 
 ## No Script Code on Objects
-Source code should be in a separate file in the `src/` tree, and not placed directly in the TTS objects. The Lua script on TTS objects should be nothing more than a `require()` statement which includes the code for that object.
+Source code should live in a separate file under the `src/` tree instead of being embedded directly in TTS objects. The Lua script on an object should be limited to a `require()` call that includes the relevant code.
 
-**Exception:** Objects which share a script may place variables before the `require()` to provide configuration which the included file will use. [Example](https://github.com/argonui/SCED/blob/main/objects/Playermat1White.8b081b.ttslua)
-
-**Exception:** Objects which are included in downloadable campaigns are not currently integrated with the src/ tree, and must have code placed on them directly.
+**Exception:** Objects that share a script may place variables before the `require()` to provide configuration for the included file. [Example](https://github.com/Chr1Z93/SCED/blob/main/src/playercards/cards/FalseCovenant.ttslua)
 
 ## Cross-Object Access
-Objects which access other objects should do so through our API pattern. Use of direct access including `get/setVar()`, `get/setTable()`, and `call()` are strongly discouraged as they create excessive coupling between objects, making future maintenance difficult.
+Objects that need to interact with other objects should do so through our API pattern. Direct access through `getVar()`, `setVar()`, `getTable()`, `setTable()`, or `call()` is strongly discouraged because it creates tight coupling between objects and makes future maintenance harder.
 
 ### Object API Pattern
-Objects in TTS can access other objects, typically using something like this:
+In TTS, object-to-object access often looks like this:
 ```
 local someObj = getObjectByGUID("abc123")
 someObj.call("someFunction")
 ```
 
-This style is fragile, for a number of reasons:
-1. It creates excessive direct coupling between objects
-2. It's difficult to find everywhere that is referencing an object
-3. Changing the GUID becomes dangerous, as all uses must be updated
+This design is fragile for a few reasons:
+1. It creates direct coupling between objects.
+2. It is difficult to find every place that references a given object.
+3. Changing a GUID risks breaking multiple references at once.
 
-To avoid this, SCED uses an API pattern which provides a delegate to the object.
+To avoid this, SCED uses a delegate/API pattern that centralizes access.
 
 **SomeObjApi.ttslua**
 ```lua
@@ -60,10 +61,17 @@ function doSomethingElse()
  someObjApi.someFunction(5, 2)
 end
 ```
-While these are similar at the core, isolating access to SomeObj within the API removes the direct coupling, providing a control point for refactoring, limiting access, and single-point definition of other GUIDs.
 
-API files should be `require`'d at the top of the file/scope and alphabetically sorted.
+This approach keeps access to `SomeObj` isolated in one place, makes refactors safer, limits the scope of coupling, and gives a single place to manage GUID changes.
+
+API files should be `require`'d at the top of the file or scope and sorted alphabetically.
 
 # Soft Requirements
 ## Limit Use of Tags
-While tags are a very useful feature of TTS, excessive use can become unwieldy. Tags should be added only when they are the best (or only) choice for the feature being implemented.
+Tags are useful, but too many can make objects and scripts difficult to maintain. Add tags only when they are the clearest or only practical choice for the feature being implemented.
+
+## Keep changes focused
+Prefer small, well-scoped pull requests over large rewrites. It is much easier to review and maintain targeted changes that handle one problem clearly.
+
+## Document the intent
+When something is non-obvious, add comments or documentation that explain the reasoning. Future contributors will be grateful, and maintainers can review the intent more easily.
