@@ -108,6 +108,10 @@ Cost of the card.
 
 The level of the card, 0-5. If a card has no level (such as an encounter card or investigator signature card) this should be omitted.
 
+### dreaming: Number
+
+Dreaming value (used in the Power of the Dreamlands deckbuilding expansion) of the card.
+
 ### permanent: Boolean
 
 Whether this card is a Permanent. Value should be true or false (note that this is not a string, so it should not have quotes) and will only be present if the value is true.
@@ -509,6 +513,24 @@ This section lists the uses for each field, either already in SCED or planned fo
     }
   ],
   "cycle": "The Dunwich Legacy"
+}
+```
+
+## Blade of the Sky-Sea, Level 3
+
+```json
+{
+  "id": "14040",
+  "type": "Asset",
+  "slot": "Hand",
+  "class": "Rogue",
+  "level": 3,
+  "dreaming": 2,
+  "traits": "Item. Weapon. Melee. Dreamlands.",
+  "combatIcons": 1,
+  "agilityIcons": 1,
+  "wildIcons": 1,
+  "cycle": "Power of the Dreamlands"
 }
 ```
 
